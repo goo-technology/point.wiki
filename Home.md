@@ -14,4 +14,4 @@ Point Es una criptomoneda creada con el objetivo de impulsar la adopción de las
 * Starting difficulty: 0.00024414
 * Tope de monedas: 90,000 millones
 
-[Block explorer](http://explorer.pointsr.cool:3002/) | [Web Wallet](https://pointsr.cool)
+[Block explorer](http://explorer.pointsr.cool:3002/) | [Web Wallet](https://pointsr.cool) | [Facebook](https://www.facebook.com/Point-336970343489175/)
