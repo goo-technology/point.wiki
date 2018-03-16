@@ -1,5 +1,7 @@
 # Point | ¡Bienvenido!
 
+Point Es una criptomoneda creada con el objetivo de impulsar la adopción de las criptomonedas por el público general. Se ha preminado una fuerte cantidad de monedas que serán distribuidas entre el público general a través de un programa de recompensas que podrá ser operado por cualquier negocio que desee participar así como a través de la cartera para smartphones.
+
 ### Detalles de la moneda
 
 * Algoritmo PoW: Scrypt
