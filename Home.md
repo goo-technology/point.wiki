@@ -12,4 +12,4 @@
 * Starting difficulty: 0.00024414
 * Tope de monedas: 90,000 millones
 
-[Block explorer](http://explorer.pointsr.cool:3002/)
+[Block explorer](http://explorer.pointsr.cool:3002/) | [Web Wallet](https://pointsr.cool)
