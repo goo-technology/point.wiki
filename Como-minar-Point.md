@@ -1,6 +1,7 @@
 ## 1. Crea una dirección Point para recibir los pagos.
-*Crea una cuenta en la Web wallet de [Points R Cool](https://pointsr.cool/index.php?registro=1)
-*Copia la dirección COOL (código que aparece en la pantalla principal después de haber ingresado) e ingresarla al momento de registro en el Pool
+
+* Crea una cuenta en la Web wallet de [Points R Cool](https://pointsr.cool/index.php?registro=1)
+* Copia la dirección COOL (código que aparece en la pantalla principal después de haber ingresado) e ingresarla al momento de registro en el Pool
 
 ## 2. Crea una cuenta en el Pool.
 * Regístrate [aquí](http://pool.pointsr.cool/index.php?page=register), o ingresa si ya tienes una cuenta.
