@@ -22,3 +22,27 @@ Si utilizas Linux, escribe lo siguiente en la consola:
 `./bfgminer --scrypt -o stratum+tcp://pool.pointsr.cool:3333 -u Weblogin.WorkerName -p WorkerPassword
 `
 
+Si vas a minar con sistema operativo Windows, entonces necesitas crear un archivo .bat para iniciar tu minero.
+Simplemente abre el blok de notas despues copia y pega lo siguiente:
+
+*CGMiner
+
+`cgminer --scrypt -o stratum+tcp://pool.pointsr.cool:3333 -u Weblogin.WorkerName -p WorkerPassword
+`
+
+*BFGMiner
+
+`bfgminer --scrypt -o stratum+tcp://pool.pointsr.cool:3333 -u Weblogin.WorkerName -p WorkerPassword
+`
+
+*MinerD
+
+`minerd -a scrypt -t 6 -s 4 -o stratum+tcp://pool.pointsr.cool:3333 -u Weblogin.WorkerName -p WorkerPassword
+`
+
+*Cudaminer For NVIDIA Cards
+
+
+`cudaminer -o stratum+tcp://pool.pointsr.cool:3333 -u Weblogin.WorkerName -p WorkerPassword
+`
+
