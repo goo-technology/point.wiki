@@ -10,3 +10,15 @@
 * Fabulous Panda Miner Mac OS X: [Descargar](http://fabulouspanda.co.uk/macminer/)
 * Minerd CPU Miner Mac/Linux/Windows: [Descargar](https://bitcointalk.org/index.php?topic=55038.msg654850#msg654850).
 
+## 3. Configura tu minero
+Si utilizas Linux, escribe lo siguiente en la consola:
+*CGMiner
+
+`./cgminer --scrypt -o stratum+tcp://pool.pointsr.cool:3333 -u Weblogin.WorkerName -p WorkerPassword
+`
+
+*BFGMiner
+
+`./bfgminer --scrypt -o stratum+tcp://pool.pointsr.cool:3333 -u Weblogin.WorkerName -p WorkerPassword
+`
+
