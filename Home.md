@@ -8,7 +8,7 @@ Point Es una criptomoneda creada con el objetivo de impulsar la adopción de las
 * Recompensa por bloque:
 * 1,000,000,000 en el bloque 2
 * 5 hasta el bloque 50,000
-* a partir del bloque 50,001 (altura del bloque / 100,000)
+* a partir del bloque 50,001 ([Height / 100,000](https://github.com/goo-technology/point/wiki/Height-entre--100000))
 * Tiempo por bloque: 15 segundos
 * Reajuste de dificultad: cada 4 bloques
 * Starting difficulty: 0.00024414
