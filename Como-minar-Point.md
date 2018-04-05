@@ -43,7 +43,7 @@ Simplemente abre el blok de notas despues copia y pega lo siguiente:
 
 *MinerD
 
-`minerd -a scrypt -t 6 -s 4 -o stratum+tcp://pool.pointsr.cool:3333 -u Weblogin.WorkerName -p WorkerPassword
+`minerd -t 6 -s 4 -o stratum+tcp://pool.pointsr.cool:3333 -u Weblogin.WorkerName -p WorkerPassword
 `
 
 *Cudaminer For NVIDIA Cards
